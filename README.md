@@ -155,6 +155,7 @@
 
 ## Go 
 
+- [dzaczek/phoneborg](https://github.com/dzaczek/phoneborg) - Proof of concept: turn old Android phones into an LLM inference cluster. ADB zero-touch provisioning, llama.cpp on each phone, OpenAI-compatible gateway with failover and session affinity, Prometheus 
 - [dei79/disk-shell](https://github.com/dei79/disk-shell) - Native multi-tab terminal for Synology DSM with background sessions, split views, search and secure file uploads.
 - [drogers0/gh-image](https://github.com/drogers0/gh-image) - A gh CLI extension that uploads attachments to GitHub from the command line
 - [stupside/castor](https://github.com/stupside/castor) - Point it at any web page and it finds the video, transcodes it, and streams it to your TV in real time. It even burns in subtitles.
