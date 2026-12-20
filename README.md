@@ -460,7 +460,7 @@
 
 ## Python 
 
-- [NVlabs/nanolize](https://github.com/NVlabs/nanolize) - Rewrite any repo into a nano one. https://discord.com/invite/dfVuTAB4GD
+- [NVlabs/nanolize](https://github.com/NVlabs/nanolize) - Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD
 - [phone-harness/phone-harness](https://github.com/phone-harness/phone-harness) - let your agent control your phone
 - [es-ine/mcp](https://github.com/es-ine/mcp) - MCP server connecting AI assistants to the Spanish National Statistics Institute (INE) public API. Enables access to official demographic, economic and social statistics, making it easy to search, ret
 - [albertomf1979/wcag-accessibility-agent](https://github.com/albertomf1979/wcag-accessibility-agent) - WCAG 2.1 accessibility agent built on Anthropic API. Audits, evaluates and fixes digital products for UX, UI and development teams. Includes an installable Skill for Claude.ai and a full CLI with PDF/
@@ -643,6 +643,7 @@
 
 ## Rust 
 
+- [anomalyco/darkline](https://github.com/anomalyco/darkline) - Darkline: a free, native PDF reader and editor
 - [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) - Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.
 - [fallow-rs/fallow](https://github.com/fallow-rs/fallow) - Keep TypeScript and JavaScript codebases clean without reading every line. Catches dead code, duplication, architecture rule violations, import cycles, complexity hotspots, styling drift, and weak tes
 - [pbakaus/impeccable](https://github.com/pbakaus/impeccable) - The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
