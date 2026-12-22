@@ -250,6 +250,7 @@
 
 ## JavaScript 
 
+- [joomengine/mariadb-wasm-bridge](https://github.com/joomengine/mariadb-wasm-bridge) - A PHP-to-MariaDB WebAssembly bridge for browser-based applications with persistent database storage.
 - [soderlind/skills](https://github.com/soderlind/skills) - Public AI agent skills for WordPress development, JavaScript modernization, and Azure infrastructure.
 - [midzer/tobii](https://github.com/midzer/tobii) - An accessible, open-source lightbox with no dependencies
 - [crgarsan/mitomapa-canario](https://github.com/crgarsan/mitomapa-canario) - Recurso educativo abierto sobre mitos, leyendas y patrimonio canario para Primaria y Secundaria
