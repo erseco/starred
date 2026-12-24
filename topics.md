@@ -1269,6 +1269,7 @@
 
 ## others 
 
+- [eXeConvert/eXeConvert.github.io](https://github.com/eXeConvert/eXeConvert.github.io) - Conversor de proyectos eXeLearning entre .elp, .elpx, .docx, PDF y Markdown, disponible como web app y como CLI instalable, con previsualización local y soporte de fórmulas editables.
 - [joomengine/mariadb-wasm-bridge](https://github.com/joomengine/mariadb-wasm-bridge) - A PHP-to-MariaDB WebAssembly bridge for browser-based applications with persistent database storage.
 - [anomalyco/darkline](https://github.com/anomalyco/darkline) - Darkline: a free, native PDF reader and editor
 - [schemd/circuitikz](https://github.com/schemd/circuitikz) - Convert a strict subset of CircuiTikZ into schemd source, preserving circuit topology.
