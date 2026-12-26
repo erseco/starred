@@ -165,7 +165,7 @@
 - [msoap/shell2http](https://github.com/msoap/shell2http) - Executing shell commands via HTTP server
 - [mmulet/term.everything](https://github.com/mmulet/term.everything) - Run any GUI app in the terminal❗
 - [rzane/docker2exe](https://github.com/rzane/docker2exe) - Convert a Docker image to an executable
-- [nicholas-fedor/watchtower](https://github.com/nicholas-fedor/watchtower) - Automate Docker container image updates
+- [nicholas-fedor/watchtower](https://github.com/nicholas-fedor/watchtower) - Automate Docker container updates
 - [jesseduffield/lazydocker](https://github.com/jesseduffield/lazydocker) - The lazier way to manage everything docker
 - [nezhahq/nezha](https://github.com/nezhahq/nezha) - :trollface: Self-hosted, lightweight server and website monitoring and O&M tool
 - [sinclairtarget/git-who](https://github.com/sinclairtarget/git-who) - Git blame for file trees
@@ -251,6 +251,7 @@
 ## JavaScript 
 
 - [joomengine/mariadb-wasm-bridge](https://github.com/joomengine/mariadb-wasm-bridge) - A PHP-to-MariaDB WebAssembly bridge for browser-based applications with persistent database storage.
+- [schemd/circuitikz](https://github.com/schemd/circuitikz) - Convert a strict subset of CircuiTikZ into schemd source, preserving circuit topology.
 - [soderlind/skills](https://github.com/soderlind/skills) - Public AI agent skills for WordPress development, JavaScript modernization, and Azure infrastructure.
 - [midzer/tobii](https://github.com/midzer/tobii) - An accessible, open-source lightbox with no dependencies
 - [crgarsan/mitomapa-canario](https://github.com/crgarsan/mitomapa-canario) - Recurso educativo abierto sobre mitos, leyendas y patrimonio canario para Primaria y Secundaria
@@ -460,7 +461,7 @@
 
 ## Python 
 
-- [NVlabs/nanolize](https://github.com/NVlabs/nanolize) - Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD
+- [NVlabs/nanolize](https://github.com/NVlabs/nanolize) - Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD
 - [phone-harness/phone-harness](https://github.com/phone-harness/phone-harness) - let your agent control your phone
 - [es-ine/mcp](https://github.com/es-ine/mcp) - MCP server connecting AI assistants to the Spanish National Statistics Institute (INE) public API. Enables access to official demographic, economic and social statistics, making it easy to search, ret
 - [albertomf1979/wcag-accessibility-agent](https://github.com/albertomf1979/wcag-accessibility-agent) - WCAG 2.1 accessibility agent built on Anthropic API. Audits, evaluates and fixes digital products for UX, UI and development teams. Includes an installable Skill for Claude.ai and a full CLI with PDF/
@@ -762,7 +763,6 @@
 ## TypeScript 
 
 - [eXeConvert/eXeConvert.github.io](https://github.com/eXeConvert/eXeConvert.github.io) - Conversor de proyectos eXeLearning entre .elp, .elpx, .docx, PDF y Markdown, disponible como web app y como CLI instalable, con previsualización local y soporte de fórmulas editables.
-- [schemd/circuitikz](https://github.com/schemd/circuitikz) - Convert a strict subset of CircuiTikZ into schemd source, preserving circuit topology.
 - [nilbuild/driver.js](https://github.com/nilbuild/driver.js) - A lightweight, dependency-free JavaScript library for guiding user focus across the page.
 - [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) - Keep your coding agent up to date with the latest web best practices
 - [ExaDev/documents.js](https://github.com/ExaDev/documents.js) - TypeScript monorepo of MIT-licensed packages for lossless, type-safe document conversion across OOXML, OpenDocument, Markdown, EPUB and PDF
