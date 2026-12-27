@@ -409,6 +409,7 @@
 
 ## PHP 
 
+- [WordPress/sqlite-database-integration](https://github.com/WordPress/sqlite-database-integration) - Feature Plugin to add SQLite support to WordPress. Under Development.
 - [adamjenkins/moodle-local_oerexchange](https://github.com/adamjenkins/moodle-local_oerexchange) - An exchange plugin to enable Open Educational Resource sharing
 - [rlorenzo/mago-wordpress](https://github.com/rlorenzo/mago-wordpress) - Mago extension that ports the WordPress Coding Standards sniffs to Mago lint rules and phpstan-wordpress checks to mago analyze, with phpcs and PHPStan migration and WordPress-aware formatting.
 - [shipmonk-rnd/turbocov](https://github.com/shipmonk-rnd/turbocov) - ⚡ Coverage engine for PHP at near-native speed! 400× less overhead than Xdebug, 30× less than PCOV. ZERO overhead for code you do not measure (like vendor).
