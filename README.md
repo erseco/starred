@@ -250,6 +250,7 @@
 
 ## JavaScript 
 
+- [erseco/facturascripts-playground](https://github.com/erseco/facturascripts-playground) - Run FacturaScripts in the browser via WebAssembly PHP
 - [joomengine/mariadb-wasm-bridge](https://github.com/joomengine/mariadb-wasm-bridge) - A PHP-to-MariaDB WebAssembly bridge for browser-based applications with persistent database storage.
 - [schemd/circuitikz](https://github.com/schemd/circuitikz) - Convert a strict subset of CircuiTikZ into schemd source, preserving circuit topology.
 - [soderlind/skills](https://github.com/soderlind/skills) - Public AI agent skills for WordPress development, JavaScript modernization, and Azure infrastructure.
@@ -409,6 +410,10 @@
 
 ## PHP 
 
+- [erseco/alpine-facturascripts](https://github.com/erseco/alpine-facturascripts) - A lightweight FacturaScripts Docker image built on Alpine Linux
+- [erseco/facturascripts-plugin-template](https://github.com/erseco/facturascripts-plugin-template) - Template for develop facturascripts plugins
+- [erseco/facturascripts-plugin-AiScan](https://github.com/erseco/facturascripts-plugin-AiScan) - Plugin que permite escanear facturas de proveedor con ayuda de IA directamente desde la edición de la factura de compra.
+- [erseco/alpine-moodle](https://github.com/erseco/alpine-moodle) - Moodle docker image based on Alpine Linux
 - [WordPress/sqlite-database-integration](https://github.com/WordPress/sqlite-database-integration) - Feature Plugin to add SQLite support to WordPress. Under Development.
 - [adamjenkins/moodle-local_oerexchange](https://github.com/adamjenkins/moodle-local_oerexchange) - An exchange plugin to enable Open Educational Resource sharing
 - [rlorenzo/mago-wordpress](https://github.com/rlorenzo/mago-wordpress) - Mago extension that ports the WordPress Coding Standards sniffs to Mago lint rules and phpstan-wordpress checks to mago analyze, with phpcs and PHPStan migration and WordPress-aware formatting.
@@ -514,7 +519,6 @@
 - [InkboxSoftware/excelCPU](https://github.com/InkboxSoftware/excelCPU) - 16-bit CPU for Excel, and related files
 - [jkwill87/mnamer](https://github.com/jkwill87/mnamer) - media file renaming and organizing tool
 - [72nd/deck-cli](https://github.com/72nd/deck-cli) - CLI Interface for Nextcloud Deck
-- [erseco/moving_target_defense](https://github.com/erseco/moving_target_defense) - Evolutionary Based Moving Target Cyber-Defense Master Thesis
 - [jakecreps/poastal](https://github.com/jakecreps/poastal) - Poastal - the Email OSINT tool
 - [t3l3machus/toxssin](https://github.com/t3l3machus/toxssin) - An XSS exploitation command-line interface and payload generator.
 - [openai/openai-cookbook](https://github.com/openai/openai-cookbook) - Examples and guides for using the OpenAI API
@@ -641,7 +645,6 @@
 - [jordansissel/fpm](https://github.com/jordansissel/fpm) - Effing package management! Build packages for multiple platforms (deb, rpm, etc) with great ease and sanity.
 - [nsidc/vagrant-vsphere](https://github.com/nsidc/vagrant-vsphere) - VMware vSphere provider for Vagrant
 - [chromebrew/chromebrew](https://github.com/chromebrew/chromebrew) - Package manager for Chrome OS
-- [erseco/napakalaki_ruby](https://github.com/erseco/napakalaki_ruby) - Implementación en ruby del Juego Napakalaki para la asignatura PDOO de la UGR (ETSIIT)
 - [roo-rb/roo](https://github.com/roo-rb/roo) - Roo provides an interface to spreadsheets of several sorts.
 
 ## Rust 
@@ -745,7 +748,6 @@
 ## TeX 
 
 - [Ondiz/cursoLatex](https://github.com/Ondiz/cursoLatex) - Un curso no convencional de Latex
-- [erseco/ugr_tfg](https://github.com/erseco/ugr_tfg) - Trabajo de Fin de Grado - Análisis de plataforma de recursos de apoyo a la docencia Prado2
 - [JJ/edubots-paper](https://github.com/JJ/edubots-paper) - Paper describing best practices in use of instant messaging systems and bots attached to them.
 - [Witiko/markdown](https://github.com/Witiko/markdown) - :notebook_with_decorative_cover: A package for converting and rendering markdown documents in TeX
 - [JJ/2020-evo-mtd-ppsn](https://github.com/JJ/2020-evo-mtd-ppsn) - Mobile target defense paper for PPSN
