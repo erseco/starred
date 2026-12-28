@@ -585,7 +585,6 @@
 
 - [openai/codex-security](https://github.com/openai/codex-security) - OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security
 - [aliasrobotics/cai](https://github.com/aliasrobotics/cai) - Cybersecurity AI (CAI), the framework for AI Security
-- [erseco/moving_target_defense](https://github.com/erseco/moving_target_defense) - Evolutionary Based Moving Target Cyber-Defense Master Thesis
 - [antoniaci/blackbird](https://github.com/antoniaci/blackbird) - An OSINT tool to search for accounts by username and email in social networks.
 - [ultrasecurity/Storm-Breaker](https://github.com/ultrasecurity/Storm-Breaker) - Full-featured Social Engineering Framework with Page Cloning, MITM Proxy, Credential Capture, Session Extraction, and Real-time Monitoring.
 - [wazuh/wazuh](https://github.com/wazuh/wazuh) - Wazuh - The Open Source Security Platform. Unified XDR and SIEM protection for endpoints and cloud workloads.
@@ -654,6 +653,8 @@
 
 ## docker 
 
+- [erseco/alpine-facturascripts](https://github.com/erseco/alpine-facturascripts) - A lightweight FacturaScripts Docker image built on Alpine Linux
+- [erseco/alpine-moodle](https://github.com/erseco/alpine-moodle) - Moodle docker image based on Alpine Linux
 - [getwud/wud](https://github.com/getwud/wud) - Keep your containers up-to-date!
 - [msoap/shell2http](https://github.com/msoap/shell2http) - Executing shell commands via HTTP server
 - [fsociety-team/fsociety](https://github.com/fsociety-team/fsociety) - A Modular Penetration Testing Framework
@@ -874,7 +875,6 @@
 - [erseco/alpine-wordpress](https://github.com/erseco/alpine-wordpress) - WordPress docker image based on Alpine Linux
 - [nextcloud/deck](https://github.com/nextcloud/deck) - 🗂 Kanban-style project & personal management tool for Nextcloud, similar to Trello
 - [JJ/hoborg](https://github.com/JJ/hoborg) - A dieselpunk novel with Spanish-created robot hobos in a balcanized America at the beginning of the XX century
-- [erseco/ugr_tfg](https://github.com/erseco/ugr_tfg) - Trabajo de Fin de Grado - Análisis de plataforma de recursos de apoyo a la docencia Prado2
 - [sudipghimire533/ytui-music](https://github.com/sudipghimire533/ytui-music) - Youtube client in terminal for music ( lightweight youtube client )
 - [openwrt/packages](https://github.com/openwrt/packages) - Community maintained packages for OpenWrt. Documentation for submitting pull requests is in CONTRIBUTING.md
 - [swisskyrepo/PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings) - A list of useful payloads and bypass for Web Application Security and Pentest/CTF
@@ -1269,6 +1269,9 @@
 
 ## others 
 
+- [erseco/facturascripts-playground](https://github.com/erseco/facturascripts-playground) - Run FacturaScripts in the browser via WebAssembly PHP
+- [erseco/facturascripts-plugin-template](https://github.com/erseco/facturascripts-plugin-template) - Template for develop facturascripts plugins
+- [erseco/facturascripts-plugin-AiScan](https://github.com/erseco/facturascripts-plugin-AiScan) - Plugin que permite escanear facturas de proveedor con ayuda de IA directamente desde la edición de la factura de compra.
 - [WordPress/sqlite-database-integration](https://github.com/WordPress/sqlite-database-integration) - Feature Plugin to add SQLite support to WordPress. Under Development.
 - [eXeConvert/eXeConvert.github.io](https://github.com/eXeConvert/eXeConvert.github.io) - Conversor de proyectos eXeLearning entre .elp, .elpx, .docx, PDF y Markdown, disponible como web app y como CLI instalable, con previsualización local y soporte de fórmulas editables.
 - [joomengine/mariadb-wasm-bridge](https://github.com/joomengine/mariadb-wasm-bridge) - A PHP-to-MariaDB WebAssembly bridge for browser-based applications with persistent database storage.
@@ -1576,7 +1579,6 @@
 - [ddouble/bsie](https://github.com/ddouble/bsie) - Bootstrap IE6 Compatible Library
 - [armooo/cloudprint](https://github.com/armooo/cloudprint) - Google cloudprint proxy
 - [deepakdaswani/whatsapp_discover](https://github.com/deepakdaswani/whatsapp_discover) - "Whatsapp Discover" is a tool for getting phone numbers of devices using Whatsapp by real time sniffing from an interface (disabled in this first version) or from a list of pcap files, which can be pr
-- [erseco/napakalaki_ruby](https://github.com/erseco/napakalaki_ruby) - Implementación en ruby del Juego Napakalaki para la asignatura PDOO de la UGR (ETSIIT)
 - [erseco/napakalaki_java](https://github.com/erseco/napakalaki_java) - Implementación en java del Juego Napakalaki para la asignatura PDOO de la UGR (ETSIIT)
 - [offensive-security/exploitdb](https://github.com/offensive-security/exploitdb) - The legacy Exploit Database repository - New repo located at https://gitlab.com/exploit-database/exploitdb
 - [zoraidacallejas/sandra](https://github.com/zoraidacallejas/sandra) - Speech ANDroid Apps
@@ -1822,7 +1824,6 @@
 - [jofpin/trape](https://github.com/jofpin/trape) - People tracker on the Internet: OSINT analysis and research tool by Jose Pino
 - [nyariv/SandboxJS](https://github.com/nyariv/SandboxJS) - Safe eval runtime
 - [mayankmetha/Rucky](https://github.com/mayankmetha/Rucky) - A simple to use USB HID Rubber Ducky Launch Pad for Android.
-- [erseco/ugr_tfg](https://github.com/erseco/ugr_tfg) - Trabajo de Fin de Grado - Análisis de plataforma de recursos de apoyo a la docencia Prado2
 - [swisskyrepo/PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings) - A list of useful payloads and bypass for Web Application Security and Pentest/CTF
 - [pwndoc/pwndoc](https://github.com/pwndoc/pwndoc) - Pentest Report Generator
 - [CTFd/CTFd](https://github.com/CTFd/CTFd) - CTFs as you need them
