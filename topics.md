@@ -1019,6 +1019,7 @@
 
 ## latex 
 
+- [daviddavo/fistrum](https://github.com/daviddavo/fistrum) - Chiquito de la Calzada dummy text for LaTeX
 - [ronkok/Temml](https://github.com/ronkok/Temml) - TeX-to-MathML conversion library in JavaScript
 - [Ondiz/cursoLatex](https://github.com/Ondiz/cursoLatex) - Un curso no convencional de Latex
 - [Witiko/markdown](https://github.com/Witiko/markdown) - :notebook_with_decorative_cover: A package for converting and rendering markdown documents in TeX
