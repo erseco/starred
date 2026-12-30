@@ -753,6 +753,7 @@
 
 ## TeX 
 
+- [daviddavo/fistrum](https://github.com/daviddavo/fistrum) - Chiquito de la Calzada dummy text for LaTeX
 - [Ondiz/cursoLatex](https://github.com/Ondiz/cursoLatex) - Un curso no convencional de Latex
 - [JJ/edubots-paper](https://github.com/JJ/edubots-paper) - Paper describing best practices in use of instant messaging systems and bots attached to them.
 - [Witiko/markdown](https://github.com/Witiko/markdown) - :notebook_with_decorative_cover: A package for converting and rendering markdown documents in TeX
